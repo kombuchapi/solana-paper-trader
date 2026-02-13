@@ -1,0 +1,13 @@
+{
+  "balance": {
+    "sol": 1.0,
+    "usdc": 0.0
+  },
+  "positions": [],
+  "trade_history": [],
+  "config": {
+    "slippage_sim": 0.01,
+    "fee_sim": 0.005,
+    "dex": "jupiter_api"
+  }
+}
